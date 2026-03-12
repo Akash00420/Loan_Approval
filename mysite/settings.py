@@ -24,9 +24,11 @@ SECRET_KEY = 'django-insecure-8#p2cm^!i2md6=#w6%!gb1tv4*un#dk9(e!9vr54hvh++m6f*u
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = os.environ.get('DEBUG', 'False') == 'True'
-
+# TO this:
 ALLOWED_HOSTS = [
-    'loan-predictor-drea.onrender.com'
+    'loan-predictor-drea.onrender.com',
+    'localhost',
+    '127.0.0.1',
 ]
 
 CSRF_TRUSTED_ORIGINS = [
